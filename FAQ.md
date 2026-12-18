@@ -31,7 +31,7 @@ move over by themselves, and DiskForge Live sticks can be updated with Make a Di
 
 **Is there a list of add-ons to download?**  
 Not yet. To share one, send its `addon.json`; the other person adds it with Tools → Add-ons → Install from File. See
-[Add-ons and Themes](Add-ons-and-Themes).
+[Add-ons and Themes](Add%E2%80%90ons-and-Themes).
 
 **Can I translate it?**  
 Yes, see [Building from Source](Building-from-Source#translating).
