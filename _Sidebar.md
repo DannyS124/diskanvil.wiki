@@ -12,7 +12,7 @@
 - [Fixing a PC](Fixing-a-PC)
 - [USB Sticks](USB-Sticks)
 - [Backups, Cloning and Erasing](Backups-and-Erasing)
-- [Add-ons and Themes](Add-ons-and-Themes)
+- [Add-ons and Themes](Add%E2%80%90ons-and-Themes)
 
 **DiskAnvil Live**
 - [DiskAnvil Live](DiskAnvil-Live)
