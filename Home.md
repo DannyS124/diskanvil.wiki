@@ -26,7 +26,7 @@ runs from is locked, so you can't format it by accident.
 - [Fixing a PC](Fixing-a-PC): Windows Won't Start, crash reports, viruses, boot repairs
 - [USB Sticks](USB-Sticks): writing images, Windows install sticks, fake stick checks
 - [Backups, Cloning and Erasing](Backups-and-Erasing): images, clones, Wipe Disk, Secure Erase
-- [Add-ons and Themes](Add-ons-and-Themes): your own menu actions and colours
+- [Add-ons and Themes](Add%E2%80%90ons-and-Themes): your own menu actions and colours
 
 ## Other pages
 
