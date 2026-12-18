@@ -51,7 +51,7 @@ PRs are welcome. A few rules:
 - Don't open block devices directly or run anything as root. Everything goes through udisks2.
 - DiskAnvil never listens for other programs (no sockets, no D-Bus service of its own); the release script stops if
   that changes.
-- Want to add something without touching the code? Make an add-on instead: see [Add-ons and Themes](Add-ons-and-Themes).
+- Want to add something without touching the code? Make an add-on instead: see [Add-ons and Themes](Add%E2%80%90ons-and-Themes).
 
 Contributions are GPL-3.0-or-later like the rest of the project.
 
